@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.0819985">
+  <test-suite type="TestSuite" id="1000" name="helium-task2-water" fullname="helium-task2-water" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.081999" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1009" name="TetraWater.Tests.EditMode.dll" fullname="/Volumes/hamelin-ssd/gemini工作区/helium-task2-water/Library/ScriptAssemblies/TetraWater.Tests.EditMode.dll" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.078135" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="75263" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1010" name="TetraWater" fullname="TetraWater" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.078001" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1011" name="Tests" fullname="TetraWater.Tests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.077958" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1012" name="EditMode" fullname="TetraWater.Tests.EditMode" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.077890" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="TetCoreEditModeTests" fullname="TetraWater.Tests.EditMode.TetCoreEditModeTests" classname="TetraWater.Tests.EditMode.TetCoreEditModeTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.077416" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1003" name="All24Faces_HaveOutwardNormals_AndReciprocalAdjacency" fullname="TetraWater.Tests.EditMode.TetCoreEditModeTests.All24Faces_HaveOutwardNormals_AndReciprocalAdjacency" methodname="All24Faces_HaveOutwardNormals_AndReciprocalAdjacency" classname="TetraWater.Tests.EditMode.TetCoreEditModeTests" runstate="Runnable" seed="769774911" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.011228" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="MixedCell_AllowsShallowShoreWalk_AndBlocksDeepWater" fullname="TetraWater.Tests.EditMode.TetCoreEditModeTests.MixedCell_AllowsShallowShoreWalk_AndBlocksDeepWater" methodname="MixedCell_AllowsShallowShoreWalk_AndBlocksDeepWater" classname="TetraWater.Tests.EditMode.TetCoreEditModeTests" runstate="Runnable" seed="157155407" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.022735" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="RemoveSingleBankTet_UpdatesOnlyLocalDirtyChunksAndBoundaryFaces" fullname="TetraWater.Tests.EditMode.TetCoreEditModeTests.RemoveSingleBankTet_UpdatesOnlyLocalDirtyChunksAndBoundaryFaces" methodname="RemoveSingleBankTet_UpdatesOnlyLocalDirtyChunksAndBoundaryFaces" classname="TetraWater.Tests.EditMode.TetCoreEditModeTests" runstate="Runnable" seed="868782149" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.007510" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="SaveLoadRoundTrip_RestoresExactOccupancyAttributesAndWalkability" fullname="TetraWater.Tests.EditMode.TetCoreEditModeTests.SaveLoadRoundTrip_RestoresExactOccupancyAttributesAndWalkability" methodname="SaveLoadRoundTrip_RestoresExactOccupancyAttributesAndWalkability" classname="TetraWater.Tests.EditMode.TetCoreEditModeTests" runstate="Runnable" seed="205989345" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.018841" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="SeparateStorage_EnforcesZeroOverlapBetweenWaterAndSolids" fullname="TetraWater.Tests.EditMode.TetCoreEditModeTests.SeparateStorage_EnforcesZeroOverlapBetweenWaterAndSolids" methodname="SeparateStorage_EnforcesZeroOverlapBetweenWaterAndSolids" classname="TetraWater.Tests.EditMode.TetCoreEditModeTests" runstate="Runnable" seed="2078153884" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.000667" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="SixTetrahedra_ExactVertexTuples_EqualVolume_AndPartitionUnitCube" fullname="TetraWater.Tests.EditMode.TetCoreEditModeTests.SixTetrahedra_ExactVertexTuples_EqualVolume_AndPartitionUnitCube" methodname="SixTetrahedra_ExactVertexTuples_EqualVolume_AndPartitionUnitCube" classname="TetraWater.Tests.EditMode.TetCoreEditModeTests" runstate="Runnable" seed="679874758" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.004260" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1006" name="WaterChannel_FormsSingleConnectedComponentAroundMidRiverRock" fullname="TetraWater.Tests.EditMode.TetCoreEditModeTests.WaterChannel_FormsSingleConnectedComponentAroundMidRiverRock" methodname="WaterChannel_FormsSingleConnectedComponentAroundMidRiverRock" classname="TetraWater.Tests.EditMode.TetCoreEditModeTests" runstate="Runnable" seed="1033881257" result="Passed" start-time="2026-12-25 12:09:16Z" end-time="2026-12-25 12:09:16Z" duration="0.005069" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Volumes/hamelin-ssd/gemini工作区/helium-task2-water/TestResults/Round1/editmode_results.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

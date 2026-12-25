@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="10" result="Passed" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.0353923">
+  <test-suite type="TestSuite" id="1000" name="neon-task1-sand" fullname="neon-task1-sand" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.035392" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1012" name="TetraSand.Tests.EditMode.dll" fullname="/Volumes/hamelin-ssd/gemini工作区/tetra-voxel-eval/neon-task1-sand/Library/ScriptAssemblies/TetraSand.Tests.EditMode.dll" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.031376" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="73252" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1013" name="TetraSand" fullname="TetraSand" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.031235" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1014" name="Tests" fullname="TetraSand.Tests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.031191" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1015" name="EditMode" fullname="TetraSand.Tests.EditMode" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.031120" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="TetraSandEditModeTests" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.030638" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1010" name="ConservationAndNoPenetration_StressTest" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests.ConservationAndNoPenetration_StressTest" methodname="ConservationAndNoPenetration_StressTest" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" seed="2025467418" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.013778" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="Geometry_DownwardBlockerTable_MatchesExact3DSweptInteriorOracle" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests.Geometry_DownwardBlockerTable_MatchesExact3DSweptInteriorOracle" methodname="Geometry_DownwardBlockerTable_MatchesExact3DSweptInteriorOracle" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" seed="1330415623" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.001527" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="Geometry_SixTetrahedra_MatchSpec_EqualVolume_AndDisjointInteriors" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests.Geometry_SixTetrahedra_MatchSpec_EqualVolume_AndDisjointInteriors" methodname="Geometry_SixTetrahedra_MatchSpec_EqualVolume_AndDisjointInteriors" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" seed="650106663" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.001353" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="IndependentSandTetrahedron_FallsStepByStep_PreservingShapeAndIndex" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests.IndependentSandTetrahedron_FallsStepByStep_PreservingShapeAndIndex" methodname="IndependentSandTetrahedron_FallsStepByStep_PreservingShapeAndIndex" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" seed="962708792" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.000350" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1006" name="IntraCellSupport_RockAtBottomTetrahedron_SupportsUpperSandInSameCell" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests.IntraCellSupport_RockAtBottomTetrahedron_SupportsUpperSandInSameCell" methodname="IntraCellSupport_RockAtBottomTetrahedron_SupportsUpperSandInSameCell" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" seed="1739458148" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.000094" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="MultipleSandPieces_DeterministicOrder_IndependentOfInsertionOrder" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests.MultipleSandPieces_DeterministicOrder_IndependentOfInsertionOrder" methodname="MultipleSandPieces_DeterministicOrder_IndependentOfInsertionOrder" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" seed="1061018078" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.003395" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="PartialGap_AllowsFallingThroughEmptyHalf_WhileSolidHalfSupports" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests.PartialGap_AllowsFallingThroughEmptyHalf_WhileSolidHalfSupports" methodname="PartialGap_AllowsFallingThroughEmptyHalf_WhileSolidHalfSupports" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" seed="1017171718" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.000277" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="SaveAndReload_RestoresExactCountPositionsAndSimulationBehavior" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests.SaveAndReload_RestoresExactCountPositionsAndSimulationBehavior" methodname="SaveAndReload_RestoresExactCountPositionsAndSimulationBehavior" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" seed="802506047" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.002503" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="SupportRemoval_CausesSupportedSandToResumeFalling" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests.SupportRemoval_CausesSupportedSandToResumeFalling" methodname="SupportRemoval_CausesSupportedSandToResumeFalling" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" seed="1741623248" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.000327" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1009" name="VerticalStack_FallsInLockstep_WithoutArtificialGaps" fullname="TetraSand.Tests.EditMode.TetraSandEditModeTests.VerticalStack_FallsInLockstep_WithoutArtificialGaps" methodname="VerticalStack_FallsInLockstep_WithoutArtificialGaps" classname="TetraSand.Tests.EditMode.TetraSandEditModeTests" runstate="Runnable" seed="1015202089" result="Passed" start-time="2026-12-25 12:00:07Z" end-time="2026-12-25 12:00:07Z" duration="0.000122" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Volumes/hamelin-ssd/gemini工作区/tetra-voxel-eval/neon-task1-sand/TestResults/round1-editmode.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,115 @@
+{
+    "unityVersion": "6000.7.1f1",
+    "generatedAtUtc": "2026-12-25T12:07:59.3942410Z",
+    "allRoundsPassed": true,
+    "roundsIdentical": true,
+    "comparisonDetails": "Round 1 and Round 2 match bit-for-bit across all hashes, piece counts, and tick-by-tick move traces.",
+    "rounds": [
+        {
+            "roundIndex": 1,
+            "allPassed": true,
+            "passedCount": 7,
+            "failedCount": 0,
+            "showcaseMoveCount": 57,
+            "showcaseFinalPieces": 67,
+            "showcaseFinalSand": 23,
+            "showcaseFinalRock": 43,
+            "showcaseFinalSupport": 1,
+            "showcaseInitialHashHex": "DA46263047C9F727",
+            "showcasePreRemovalHashHex": "DADBEC529A3C35D5",
+            "showcasePostRemoveAHashHex": "206FCD8AEE98453C",
+            "showcaseFinalHashHex": "F48982118EBCA5CF",
+            "moveTraceHashHex": "5DD9AE41487175B0",
+            "tests": [
+                {
+                    "name": "01_Geometry_Decomposition_And_SAT_Blockers",
+                    "passed": true,
+                    "details": "6/6 volumes=1/6 (sum=1.0), 24/24 normals outward, 15/15 static pairs disjoint, 6/6 SAT swept blocker sets exact."
+                },
+                {
+                    "name": "02_Independent_Sand_Tetrahedra_Falling",
+                    "passed": true,
+                    "details": "All 6 tetrahedron shapes (T0..T5) fell independently from y=4 to y=1 preserving IDs and shapes, zero rock penetration."
+                },
+                {
+                    "name": "03_Local_Gap_vs_Solid_Support_And_AntiTunnel",
+                    "passed": true,
+                    "details": "Verified half-cell local gap pass-through, solid support block, below-rock same-cell drop, and zero mid-sweep tunneling."
+                },
+                {
+                    "name": "04_Remove_Single_Support_Partial_Cell",
+                    "passed": true,
+                    "details": "Removing (6,2,1;T2) dropped only the 3 half-A pieces to y=1 while keeping half-B pinned at y=3; removing (6,2,1;T5) then dropped half-B cleanly."
+                },
+                {
+                    "name": "05_Deterministic_MultiPiece_Order",
+                    "passed": true,
+                    "details": "Identical 19-move deterministic sequence across repeated runs and reversed spawn order."
+                },
+                {
+                    "name": "06_Save_Reload_And_Continuation_Recovery",
+                    "passed": true,
+                    "details": "Mid-fall save/reload exact match (70 pieces, hash 09EE81F62AD9F242); post-reload continuation matched over 18 moves; corruption rejected."
+                },
+                {
+                    "name": "07_Showcase_Full_Conservation_And_Trace",
+                    "passed": true,
+                    "details": "Conserved 23 sand & 43 rock across 57 moves, final hash=F48982118EBCA5CF, trace=5DD9AE41487175B0."
+                }
+            ]
+        },
+        {
+            "roundIndex": 2,
+            "allPassed": true,
+            "passedCount": 7,
+            "failedCount": 0,
+            "showcaseMoveCount": 57,
+            "showcaseFinalPieces": 67,
+            "showcaseFinalSand": 23,
+            "showcaseFinalRock": 43,
+            "showcaseFinalSupport": 1,
+            "showcaseInitialHashHex": "DA46263047C9F727",
+            "showcasePreRemovalHashHex": "DADBEC529A3C35D5",
+            "showcasePostRemoveAHashHex": "206FCD8AEE98453C",
+            "showcaseFinalHashHex": "F48982118EBCA5CF",
+            "moveTraceHashHex": "5DD9AE41487175B0",
+            "tests": [
+                {
+                    "name": "01_Geometry_Decomposition_And_SAT_Blockers",
+                    "passed": true,
+                    "details": "6/6 volumes=1/6 (sum=1.0), 24/24 normals outward, 15/15 static pairs disjoint, 6/6 SAT swept blocker sets exact."
+                },
+                {
+                    "name": "02_Independent_Sand_Tetrahedra_Falling",
+                    "passed": true,
+                    "details": "All 6 tetrahedron shapes (T0..T5) fell independently from y=4 to y=1 preserving IDs and shapes, zero rock penetration."
+                },
+                {
+                    "name": "03_Local_Gap_vs_Solid_Support_And_AntiTunnel",
+                    "passed": true,
+                    "details": "Verified half-cell local gap pass-through, solid support block, below-rock same-cell drop, and zero mid-sweep tunneling."
+                },
+                {
+                    "name": "04_Remove_Single_Support_Partial_Cell",
+                    "passed": true,
+                    "details": "Removing (6,2,1;T2) dropped only the 3 half-A pieces to y=1 while keeping half-B pinned at y=3; removing (6,2,1;T5) then dropped half-B cleanly."
+                },
+                {
+                    "name": "05_Deterministic_MultiPiece_Order",
+                    "passed": true,
+                    "details": "Identical 19-move deterministic sequence across repeated runs and reversed spawn order."
+                },
+                {
+                    "name": "06_Save_Reload_And_Continuation_Recovery",
+                    "passed": true,
+                    "details": "Mid-fall save/reload exact match (70 pieces, hash 09EE81F62AD9F242); post-reload continuation matched over 18 moves; corruption rejected."
+                },
+                {
+                    "name": "07_Showcase_Full_Conservation_And_Trace",
+                    "passed": true,
+                    "details": "Conserved 23 sand & 43 rock across 57 moves, final hash=F48982118EBCA5CF, trace=5DD9AE41487175B0."
+                }
+            ]
+        }
+    ]
+}

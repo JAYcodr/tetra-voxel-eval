@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.0368491">
+  <test-suite type="TestSuite" id="1000" name="neon-task2-water" fullname="neon-task2-water" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.036849" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1009" name="TetraWater.EditModeTests.dll" fullname="/Volumes/hamelin-ssd/gemini工作区/neon-task2-water/Library/ScriptAssemblies/TetraWater.EditModeTests.dll" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.033130" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="75887" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1010" name="TetraWater" fullname="TetraWater" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.032959" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1011" name="Tests" fullname="TetraWater.Tests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.032913" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1012" name="EditMode" fullname="TetraWater.Tests.EditMode" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.032839" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="TetraWaterEditModeTests" fullname="TetraWater.Tests.EditMode.TetraWaterEditModeTests" classname="TetraWater.Tests.EditMode.TetraWaterEditModeTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.032375" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1006" name="CoherentRiverChannel_AllWaterTetrasFormSingleConnectedChannel" fullname="TetraWater.Tests.EditMode.TetraWaterEditModeTests.CoherentRiverChannel_AllWaterTetrasFormSingleConnectedChannel" methodname="CoherentRiverChannel_AllWaterTetrasFormSingleConnectedChannel" classname="TetraWater.Tests.EditMode.TetraWaterEditModeTests" runstate="Runnable" seed="1388931172" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.012672" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="MixedCell_ContainsBankShallowAndDeepSimultaneously_NotWholeCellBlocked" fullname="TetraWater.Tests.EditMode.TetraWaterEditModeTests.MixedCell_ContainsBankShallowAndDeepSimultaneously_NotWholeCellBlocked" methodname="MixedCell_ContainsBankShallowAndDeepSimultaneously_NotWholeCellBlocked" classname="TetraWater.Tests.EditMode.TetraWaterEditModeTests" runstate="Runnable" seed="1927710722" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.003827" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="SaveAndRestore_RoundTripIsBitForBitIdentical" fullname="TetraWater.Tests.EditMode.TetraWaterEditModeTests.SaveAndRestore_RoundTripIsBitForBitIdentical" methodname="SaveAndRestore_RoundTripIsBitForBitIdentical" classname="TetraWater.Tests.EditMode.TetraWaterEditModeTests" runstate="Runnable" seed="1767348565" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.006400" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="SingleBankTetraRemoval_UpdatesLocalBoundaryAndPreservesInvariants" fullname="TetraWater.Tests.EditMode.TetraWaterEditModeTests.SingleBankTetraRemoval_UpdatesLocalBoundaryAndPreservesInvariants" methodname="SingleBankTetraRemoval_UpdatesLocalBoundaryAndPreservesInvariants" classname="TetraWater.Tests.EditMode.TetraWaterEditModeTests" runstate="Runnable" seed="1748472533" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.002468" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="Topology_SixTetrahedra_ExactCornersVolumeAndNeighborSymmetry" fullname="TetraWater.Tests.EditMode.TetraWaterEditModeTests.Topology_SixTetrahedra_ExactCornersVolumeAndNeighborSymmetry" methodname="Topology_SixTetrahedra_ExactCornersVolumeAndNeighborSymmetry" classname="TetraWater.Tests.EditMode.TetraWaterEditModeTests" runstate="Runnable" seed="534306374" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.000708" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="Topology_WorldToTetra_MapsCentroidsAndPartitionsUnitCube" fullname="TetraWater.Tests.EditMode.TetraWaterEditModeTests.Topology_WorldToTetra_MapsCentroidsAndPartitionsUnitCube" methodname="Topology_WorldToTetra_MapsCentroidsAndPartitionsUnitCube" classname="TetraWater.Tests.EditMode.TetraWaterEditModeTests" runstate="Runnable" seed="1095415531" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.000119" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="WaterAndSolid_ZeroOverlap_WaterCannotOverwriteSolidStone" fullname="TetraWater.Tests.EditMode.TetraWaterEditModeTests.WaterAndSolid_ZeroOverlap_WaterCannotOverwriteSolidStone" methodname="WaterAndSolid_ZeroOverlap_WaterCannotOverwriteSolidStone" classname="TetraWater.Tests.EditMode.TetraWaterEditModeTests" runstate="Runnable" seed="867898173" result="Passed" start-time="2026-12-25 12:12:55Z" end-time="2026-12-25 12:12:55Z" duration="0.000157" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Volumes/hamelin-ssd/gemini工作区/neon-task2-water/Verification/round1/editmode-results.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,13 @@
+=== TetraWater Real Scene Verification (round2) ===
+Timestamp: 2026-12-25 20:14:35
+Scene: Assets/Scenes/TetraRiverDemo.unity
+Total Occupied Tetras: 1584
+  Bank: 617
+  Riverbed: 560
+  Water Total: 407 (Shallow=60, Deep=347)
+[PASS] Zero overlap & structural invariants verified.
+[PASS] Real MeshCollider hits: BankSlope Y=1.500 (expected ~1.50), Riverbed Y=0.000 (expected ~0.00)
+[PASS] Land -> Shallow Shore traversal succeeded: pos=(7.76, 1.88, 2.35), status=WalkableShallow, waterDepth=0.240
+[PASS] Deep Water blocking succeeded at pos=(7.52, 1.64, 2.35), status=WalkableShallow
+[PASS] Single bank tetra (6,1,3:T0) removed -> water filled slot, local boundary updated (9/88 columns), mixed spot changed WalkableShallow -> BlockedDeepWater.
+[PASS] Save & Restore identical (1584 tetras, saved to /Volumes/hamelin-ssd/gemini工作区/neon-task2-water/Verification/round2/world_save.json).
